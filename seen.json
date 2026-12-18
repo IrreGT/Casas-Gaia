@@ -2,7 +2,7 @@
  "arrancou": true,
  "health": {
   "casasapo": {
-   "falhas": 2,
+   "falhas": 0,
    "ultimo_alerta": "2026-11-18"
   },
   "century21": {
@@ -22,7 +22,7 @@
    "ultimo_alerta": ""
   },
   "era": {
-   "falhas": 133,
+   "falhas": 134,
    "ultimo_alerta": "2026-12-18"
   },
   "iad": {
@@ -38,7 +38,7 @@
    "ultimo_alerta": ""
   },
   "olx": {
-   "falhas": 242,
+   "falhas": 243,
    "ultimo_alerta": "2026-12-18"
   },
   "remax": {
@@ -46,7 +46,7 @@
    "ultimo_alerta": ""
   },
   "supercasa": {
-   "falhas": 6,
+   "falhas": 7,
    "ultimo_alerta": "2026-12-07"
   },
   "trovit": {
@@ -131,6 +131,7 @@
    "comprar-apartamento-t1-vila-nova-de-gaia-mafamude-ef3b11bf-f54c-11f1-b1cf-060000000058": "2026-12-11",
    "comprar-apartamento-t1-vila-nova-de-gaia-mafamude-f1a305be-e333-11f1-9aaf-060000000054": "2026-11-18",
    "comprar-apartamento-t1-vila-nova-de-gaia-mafamude-fe1f59e0-d976-11f1-b1cf-060000000058": "2026-11-06",
+   "comprar-apartamento-t1-vila-nova-de-gaia-oliveira-do-douro-04f99909-faed-11f1-b1cf-060000000058": "2026-12-18",
    "comprar-apartamento-t1-vila-nova-de-gaia-oliveira-do-douro-0b027662-e97e-11f1-bc59-060000000052": "2026-11-26",
    "comprar-apartamento-t1-vila-nova-de-gaia-oliveira-do-douro-14fde8e3-cd11-11f1-bc59-060000000052": "2026-10-22",
    "comprar-apartamento-t1-vila-nova-de-gaia-oliveira-do-douro-26cfa6a4-ef0a-11f1-9c13-060000000051": "2026-12-04",
@@ -238,6 +239,7 @@
    "comprar-apartamento-t2-vila-nova-de-gaia-canidelo-7cad88d9-ced2-11f1-b6e5-060000000058": "2026-10-23",
    "comprar-apartamento-t2-vila-nova-de-gaia-canidelo-7fff6af0-d780-11f1-b6e5-060000000058": "2026-11-03",
    "comprar-apartamento-t2-vila-nova-de-gaia-canidelo-8c3b3d99-e2a9-11f1-90a1-060000000056": "2026-11-20",
+   "comprar-apartamento-t2-vila-nova-de-gaia-canidelo-8ffdfdd5-fafe-11f1-9aaf-060000000054": "2026-12-18",
    "comprar-apartamento-t2-vila-nova-de-gaia-canidelo-a8fb17da-d5be-11f1-9aaf-060000000054": "2026-11-01",
    "comprar-apartamento-t2-vila-nova-de-gaia-canidelo-a9538816-d77e-11f1-b6e5-060000000058": "2026-11-03",
    "comprar-apartamento-t2-vila-nova-de-gaia-canidelo-caf561c9-cece-11f1-b6e5-060000000058": "2026-10-23",
@@ -283,6 +285,7 @@
    "comprar-apartamento-t2-vila-nova-de-gaia-oliveira-do-douro-b764fc48-cc49-11f1-90a1-060000000056": "2026-10-20",
    "comprar-apartamento-t2-vila-nova-de-gaia-oliveira-do-douro-c80046a1-deab-11f1-90a1-060000000056": "2026-11-15",
    "comprar-apartamento-t2-vila-nova-de-gaia-oliveira-do-douro-dcfe3172-d9d2-11f1-b1cf-060000000058": "2026-11-06",
+   "comprar-apartamento-t2-vila-nova-de-gaia-oliveira-do-douro-fd1e9f5b-faec-11f1-b1cf-060000000058": "2026-12-18",
    "comprar-apartamento-t2-vila-nova-de-gaia-oliveira-do-douro-fe8351ff-e9c2-11f1-bc59-060000000052": "2026-11-26",
    "comprar-apartamento-t2-vila-nova-de-gaia-oliveira-do-douro-freixieiro-5fc5b122-b23a-4ab0-8af4-0c732548b541": "2026-11-06",
    "comprar-apartamento-t2-vila-nova-de-gaia-oliveira-do-douro-gervide-7b1dfda1-ef03-11f1-b1cf-060000000058": "2026-12-04",
@@ -445,6 +448,7 @@
    "comprar-apartamento-t3-vila-nova-de-gaia-canidelo-910f146a-e2f8-11f1-9aaf-060000000054": "2026-11-18",
    "comprar-apartamento-t3-vila-nova-de-gaia-canidelo-9afe0431-d2ce-11f1-9a8d-060000000057": "2026-10-28",
    "comprar-apartamento-t3-vila-nova-de-gaia-canidelo-a0075f62-d2cd-11f1-9a8d-060000000057": "2026-10-28",
+   "comprar-apartamento-t3-vila-nova-de-gaia-canidelo-a1264cd7-faed-11f1-bc59-060000000052": "2026-12-18",
    "comprar-apartamento-t3-vila-nova-de-gaia-canidelo-a8c719cf-e2f8-11f1-9aaf-060000000054": "2026-11-18",
    "comprar-apartamento-t3-vila-nova-de-gaia-canidelo-b37cf9f5-d2cd-11f1-9a8d-060000000057": "2026-10-28",
    "comprar-apartamento-t3-vila-nova-de-gaia-canidelo-b43502dd-d2cc-11f1-9a8d-060000000057": "2026-10-28",
@@ -480,6 +484,7 @@
    "comprar-apartamento-t3-vila-nova-de-gaia-mafamude-ddfbe37f-dff6-11f1-9a8d-060000000057": "2026-11-15",
    "comprar-apartamento-t3-vila-nova-de-gaia-mafamude-f43efffe-cec2-11f1-9aaf-060000000054": "2026-10-23",
    "comprar-apartamento-t3-vila-nova-de-gaia-oliveira-do-douro-06d8cded-e97e-11f1-bc59-060000000052": "2026-11-26",
+   "comprar-apartamento-t3-vila-nova-de-gaia-oliveira-do-douro-0aa10de1-faed-11f1-b1cf-060000000058": "2026-12-18",
    "comprar-apartamento-t3-vila-nova-de-gaia-oliveira-do-douro-13272dcc-77fc-4dfc-a91e-ba5ba0b8b55e": "2026-10-28",
    "comprar-apartamento-t3-vila-nova-de-gaia-oliveira-do-douro-1e2436d8-cc67-11f1-9aaf-060000000054": "2026-10-20",
    "comprar-apartamento-t3-vila-nova-de-gaia-oliveira-do-douro-282dff1b-ef10-11f1-9aaf-060000000054": "2026-12-04",
@@ -545,6 +550,7 @@
    "comprar-apartamento-t3-vila-nova-de-gaia-vilar-do-paraiso-66f823fe-d514-11f1-9aaf-060000000054": "2026-11-01",
    "comprar-apartamento-t3-vila-nova-de-gaia-vilar-do-paraiso-98f69419-e982-11f1-9aaf-060000000054": "2026-11-26",
    "comprar-apartamento-t4-vila-nova-de-gaia-arcozelo-94f730ee-e35b-11f1-bc59-060000000052": "2026-11-20",
+   "comprar-apartamento-t4-vila-nova-de-gaia-arcozelo-miramar-2c6d15f8-fada-11f1-b1cf-060000000058": "2026-12-18",
    "comprar-apartamento-t4-vila-nova-de-gaia-canidelo-18d87194-cc11-11f1-9a8d-060000000057": "2026-10-20",
    "comprar-apartamento-t4-vila-nova-de-gaia-canidelo-24f001a8-d2cf-11f1-9a8d-060000000057": "2026-10-28",
    "comprar-apartamento-t4-vila-nova-de-gaia-canidelo-2f95b48a-cc11-11f1-9a8d-060000000057": "2026-10-20",
@@ -646,6 +652,7 @@
    "comprar-moradia-t3-vila-nova-de-gaia-oliveira-do-douro-4bdbccb6-f494-11f1-9aaf-060000000054": "2026-12-11",
    "comprar-moradia-t3-vila-nova-de-gaia-oliveira-do-douro-formigosa-7434fc39-85a7-4fa5-8424-ef360f01b900": "2026-10-30",
    "comprar-moradia-t3-vila-nova-de-gaia-perosinho-9b6bf24b-cef2-11f1-9aaf-060000000054": "2026-10-23",
+   "comprar-moradia-t3-vila-nova-de-gaia-praia-de-valadares-0c0199e2-f96f-11f1-9aaf-060000000054": "2026-12-18",
    "comprar-moradia-t3-vila-nova-de-gaia-santa-marinha-321d2a45-d42d-11f1-9a8d-060000000057": "2026-10-30",
    "comprar-moradia-t3-vila-nova-de-gaia-santa-marinha-854bd862-d77f-11f1-b6e5-060000000058": "2026-11-03",
    "comprar-moradia-t3-vila-nova-de-gaia-sao-felix-da-marinha-09c1edbc-dcf3-11f1-9aaf-060000000054": "2026-11-10",
@@ -776,6 +783,7 @@
    "41578320": "2026-12-07",
    "41587656": "2026-11-13",
    "41594976": "2026-12-05",
+   "41703297": "2026-12-18",
    "41720040": "2026-11-20",
    "41742628": "2026-12-07",
    "41793950": "2026-11-11",
@@ -959,6 +967,7 @@
    "43708089": "2026-12-04",
    "43709166": "2026-11-18",
    "43709487": "2026-12-08",
+   "43712676": "2026-12-18",
    "43736045": "2026-11-08",
    "43737338": "2026-11-01",
    "43772315": "2026-11-28",
@@ -979,6 +988,7 @@
    "43870232": "2026-10-24",
    "43876672": "2026-11-06",
    "43877142": "2026-11-25",
+   "43881269": "2026-12-18",
    "43883064": "2026-12-17",
    "43884882": "2026-10-28",
    "43884936": "2026-10-28",
@@ -1112,6 +1122,7 @@
    "44382543": "2026-11-23",
    "44386431": "2026-10-15",
    "44390366": "2026-12-09",
+   "44393572": "2026-12-18",
    "44393576": "2026-12-05",
    "44393904": "2026-11-17",
    "44393975": "2026-11-30",
@@ -1623,6 +1634,7 @@
    "44974573": "2026-11-22",
    "44974639": "2026-11-16",
    "44975370": "2026-10-23",
+   "44975648": "2026-12-18",
    "44976252": "2026-11-09",
    "44976367": "2026-11-25",
    "44977162": "2026-11-14",
@@ -2191,6 +2203,7 @@
    "45226415": "2026-11-04",
    "45226420": "2026-11-04",
    "45226423": "2026-11-04",
+   "45226430": "2026-12-18",
    "45226434": "2026-11-04",
    "45226437": "2026-11-04",
    "45226536": "2026-11-04",
@@ -2351,6 +2364,7 @@
    "45397734": "2026-11-01",
    "45397888": "2026-11-01",
    "45397969": "2026-11-01",
+   "45397979": "2026-12-18",
    "45398342": "2026-11-01",
    "45398734": "2026-11-01",
    "45398890": "2026-11-20",
@@ -2364,6 +2378,7 @@
    "45401901": "2026-12-09",
    "45401904": "2026-12-07",
    "45403964": "2026-11-10",
+   "45404375": "2026-12-18",
    "45405240": "2026-11-17",
    "45405264": "2026-11-13",
    "45405564": "2026-11-06",
@@ -2685,6 +2700,7 @@
    "45511278": "2026-11-10",
    "45511555": "2026-11-13",
    "45512136": "2026-11-11",
+   "45512469": "2026-12-18",
    "45512560": "2026-11-21",
    "45512612": "2026-11-28",
    "45513069": "2026-11-20",
@@ -4052,6 +4068,7 @@
    "123001034-1914": "2026-10-24",
    "123001034-1969": "2026-12-02",
    "123001034-1970": "2026-12-02",
+   "123001034-1975": "2026-12-18",
    "123001152-73": "2026-12-04",
    "123001152-74": "2026-12-04",
    "123001152-75": "2026-12-04",
@@ -4157,6 +4174,7 @@
    "124261017-149": "2026-11-17",
    "124261063-240": "2026-11-16",
    "124261063-241": "2026-11-26",
+   "124261194-91": "2026-12-18",
    "124271001-292": "2026-12-15",
    "124291136-3": "2026-12-11",
    "124321137-208": "2026-11-15",
@@ -4320,6 +4338,7 @@
    "125941115-363": "2026-10-22",
    "125941169-11": "2026-12-04",
    "125941169-13": "2026-12-04",
+   "125991009-206": "2026-12-18",
    "125991051-36": "2026-11-20",
    "126021143-91": "2026-10-15",
    "126041084-42": "2026-12-16",
@@ -4406,6 +4425,7 @@
    "127091025-2": "2026-10-21",
    "127091025-3": "2026-10-21",
    "127091029-5": "2026-12-05",
+   "127101003-31": "2026-12-18",
    "127111080-13": "2026-11-27",
    "127121003-6": "2026-11-14",
    "127141004-107": "2026-10-27",
